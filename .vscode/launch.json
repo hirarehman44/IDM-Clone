@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Run Download Manager", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "console": "integratedTerminal" },
+    { "name": "Run local test server", "type": "debugpy", "request": "launch", "module": "tests.test_server", "args": ["--port", "8000"], "console": "integratedTerminal" },
+    { "name": "Run unit tests", "type": "debugpy", "request": "launch", "module": "unittest", "args": ["discover", "-v"], "console": "integratedTerminal" }
+  ]
+}

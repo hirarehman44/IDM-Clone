@@ -1,0 +1,7 @@
+# PDC Download Manager - no pip packages are required.
+# Python side (standard library only): tkinter (GUI), http.client (probe), threading (controller), subprocess, unittest
+#
+# System packages (Ubuntu / Debian / WSL):
+#   sudo apt install python3-tk        # Tkinter
+#   sudo apt install build-essential   # g++ + make, to build the C++ pthread engine:  make -C native
+#   sudo apt install libssl-dev        # OPTIONAL: only for HTTPS downloads:  make -C native clean all TLS=1
